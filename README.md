@@ -12,7 +12,7 @@
 성능을 개선하였다.
 
 ## 2. 파일 구성
-- online_shopping.ipynb: 전체 코드 및 분석 결과
+- online_shopping (1).ipynb: 전체 코드 및 분석 결과
 - online_shoppers_intention.csv: 원본 데이터셋
 - README.md: 프로젝트 소개 및 실행 방법
 
@@ -46,7 +46,7 @@
 불러오므로 별도의 다운로드, 파일 업로드 및
 폴더 경로 설정이 필요하지 않다.
 
-[Google Colab에서 실행하기](https://colab.research.google.com/github/3k11/project/blob/main/online_shopping.ipynb)
+[Google Colab에서 실행하기](https://colab.research.google.com/github/3k11/project/blob/main/online_shopping%20%281%29.ipynb)
 
 ## 6. 주요 분석 내용
 - 탐색적 데이터 분석(EDA)
